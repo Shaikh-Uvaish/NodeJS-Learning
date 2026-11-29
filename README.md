@@ -34,3 +34,11 @@
 - Express-Router
 
 **Progress:** Day 4 Completed ✅
+
+## 📅 Day 5 – Template Engines
+- PUG Template
+- Handlebars 
+- EJS
+- Outputing Dynamic Content
+
+**Progress:** Day 5 Completed ✅
