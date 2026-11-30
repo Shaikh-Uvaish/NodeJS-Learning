@@ -48,4 +48,4 @@
 - Adding data files
 - Fetching Data files
 
-**Progress:** Day 5 Completed ✅
+**Progress:** Day 6 Completed ✅
