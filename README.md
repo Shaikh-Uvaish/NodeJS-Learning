@@ -42,3 +42,10 @@
 - Outputing Dynamic Content
 
 **Progress:** Day 5 Completed ✅
+
+## 📅 Day 6 – MVC
+- Model View Control
+- Adding data files
+- Fetching Data files
+
+**Progress:** Day 5 Completed ✅
