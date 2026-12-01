@@ -49,3 +49,10 @@
 - Fetching Data files
 
 **Progress:** Day 6 Completed ✅
+
+## 📅 Day 7 – Advanced Routing
+- Dynamic Params
+- POST request to pass Data
+- Add and Delete Cart items
+
+**Progress:** Day 7 Completed ✅
