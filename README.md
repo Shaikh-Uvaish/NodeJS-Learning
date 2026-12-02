@@ -55,3 +55,11 @@
 - POST request to pass Data
 
 **Progress:** Day 7 Completed ✅
+
+## 📅 Day 8 – SQL Introduction
+- Basic SQL & Creating Table
+- Retrieving Data
+- Fetching Data
+- Inserting Data into a Database
+
+**Progress:** Day 8 Completed ✅
