@@ -58,6 +58,7 @@
 
 ## 📅 Day 8 – SQL Introduction
 - Basic SQL & Creating Table
+- App and Database Connection
 - Retrieving Data
 - Fetching Data
 - Inserting Data into a Database
